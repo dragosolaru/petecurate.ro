@@ -36,7 +36,7 @@
 
     <link rel="icon" type="image/png" href="./logo.png">
     <!-- Preload imaginea hero (LCP critical) -->
-    <link rel="preload" as="image" href="./image0.jpeg" fetchpriority="high">
+    <link rel="preload" as="image" href="./image1.jpeg" fetchpriority="high">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://www.googletagmanager.com">
@@ -475,6 +475,64 @@ h1, h2, h3, h4 {
 
 /* Hero visual */
 .hero-right { position: relative; }
+/* ─── Hero CTA card ─── */
+.hcta {
+    background: linear-gradient(135deg, #1a1714 0%, #2a2018 100%);
+    border-radius: var(--r-xl);
+    padding: 48px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+    min-height: 360px;
+}
+.hcta::before {
+    content: '';
+    position: absolute;
+    top: -80px; left: 50%;
+    transform: translateX(-50%);
+    width: 500px; height: 300px;
+    background: radial-gradient(ellipse, rgba(239,209,74,0.12), transparent 70%);
+    pointer-events: none;
+}
+.hcta::after {
+    content: '';
+    position: absolute;
+    inset: -1px;
+    border-radius: var(--r-xl);
+    background: linear-gradient(135deg, rgba(244,155,57,0.35), transparent 50%, rgba(239,209,74,0.18));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+}
+.hcta .cta-eyebrow { position: relative; z-index: 1; }
+.hcta-h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(22px, 2.8vw, 34px);
+    font-weight: 900;
+    color: white;
+    line-height: 1.2;
+    margin: 0 auto 14px;
+    position: relative; z-index: 1;
+}
+.hcta-sub {
+    color: rgba(240,236,228,0.62);
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0 auto 32px;
+    position: relative; z-index: 1;
+}
+.hcta-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    position: relative; z-index: 2;
+}
+.hcta-actions .btn-xl { width: 100%; justify-content: center; }
 .hero-img-wrap {
     position: relative;
     border-radius: var(--r-xl);
@@ -1268,10 +1326,6 @@ h1, h2, h3, h4 {
                 <li>Soluții sigure pentru copii și animale de companie</li>
                 <li>Deplasare gratuită în Cluj-Napoca și Florești</li>
             </ul>
-            <div class="hero-actions">
-                <a class="btn btn-amber btn-xl" href="tel:+40745948849" onclick="return gtag_report_conversion('tel:+40745948849');">📞 Sună acum · 0745 948 849</a>
-                <a class="btn btn-green btn-xl" href="https://wa.me/40745948849" target="_blank" rel="noopener">💬 Programează pe WhatsApp</a>
-            </div>
             <div class="hero-trust">
                 <div class="trust-rating">
                     <span class="trust-stars">★★★★★</span>
@@ -1284,18 +1338,13 @@ h1, h2, h3, h4 {
             </div>
         </div>
         <div class="hero-right">
-            <div class="hero-img-wrap">
-                <img src="./image0.jpeg" alt="Curățare profesională saltea domiciliu Cluj-Napoca">
-                <div class="hero-float hf-guarantee">
-                    <div class="hf-g-icon">🏆</div>
-                    <div>
-                        <div class="hf-g-label">Garanție lucrare</div>
-                        <div class="hf-g-val">100%</div>
-                    </div>
-                </div>
-                <div class="hero-float hf-promo">
-                    <div class="hf-promo-big">60%</div>
-                    <div class="hf-promo-text">reducere al 2-lea<br>produs igienizat</div>
+            <div class="hcta reveal d2">
+                <span class="cta-eyebrow">Contact rapid</span>
+                <h2 class="hcta-h2">Trimite pozele și primești ofertă personalizată</h2>
+                <p class="hcta-sub">Suntem la un mesaj distanță. Trimite-ne fotografiile pe WhatsApp și revenim rapid cu prețul și disponibilitatea noastră. Fără costuri ascunse, fără surprize.</p>
+                <div class="hcta-actions">
+                    <a class="btn btn-green btn-xl" href="https://wa.me/40745948849" target="_blank" rel="noopener">💬 Scrie pe WhatsApp</a>
+                    <a class="btn btn-amber btn-xl" href="tel:+40745948849" onclick="return gtag_report_conversion('tel:+40745948849');">📞 Sună · 0745 948 849</a>
                 </div>
             </div>
         </div>
@@ -1551,15 +1600,15 @@ h1, h2, h3, h4 {
             <div>
                 <div class="eyebrow">Zona de acoperire</div>
                 <h2 class="cov-h2">Ne deplasăm în tot <span style="color:var(--amber)">județul Cluj</span></h2>
-                <p class="cov-text">Acoperim toate localitățile din județul Cluj. La solicitare, ajungem și în toată țara. Deplasarea în Cluj-Napoca și Florești este complet gratuită.</p>
-                <div class="cov-free">📍 Deplasare GRATUITĂ · Cluj & Florești</div>
+                <p class="cov-text">Acoperim toate localitățile din județul Cluj. La solicitare, ajungem și în toată țara. Deplasarea în Cluj-Napoca, Florești, Baciu, Apahida și Gilău este complet gratuită.</p>
+                <div class="cov-free">📍 Deplasare GRATUITĂ · Cluj, Florești, Baciu, Apahida & Gilău</div>
             </div>
             <div class="cov-cities">
                 <div class="cov-pill hot">Cluj-Napoca ✓</div>
                 <div class="cov-pill hot">Florești ✓</div>
-                <div class="cov-pill">Apahida</div>
-                <div class="cov-pill">Baciu</div>
-                <div class="cov-pill">Gilău</div>
+                <div class="cov-pill hot">Apahida ✓</div>
+                <div class="cov-pill hot">Baciu ✓</div>
+                <div class="cov-pill hot">Gilău ✓</div>
                 <div class="cov-pill">Câmpia Turzii</div>
                 <div class="cov-pill">Turda</div>
                 <div class="cov-pill">Dej</div>
@@ -1569,20 +1618,6 @@ h1, h2, h3, h4 {
     </div>
 </section>
 
-<!-- ── CTA ── -->
-<section class="cta-section" id="contact">
-    <div class="w">
-        <div class="cta-card reveal">
-            <span class="cta-eyebrow">Contact rapid</span>
-            <h2 class="cta-h2">Trimite pozele și primești oferta personalizată</h2>
-            <p class="cta-sub">Suntem la un mesaj distanță. Trimite-ne fotografiile pe WhatsApp și revenim rapid cu prețul și disponibilitatea noastră. Fără costuri ascunse, fără surprize.</p>
-            <div class="cta-actions">
-                <a class="btn btn-green btn-xl" href="https://wa.me/40745948849" target="_blank" rel="noopener">💬 Scrie pe WhatsApp</a>
-                <a class="btn btn-amber btn-xl" href="tel:+40745948849" onclick="return gtag_report_conversion('tel:+40745948849');">📞 Sună · 0745 948 849</a>
-            </div>
-        </div>
-    </div>
-</section>
 </main>
 
 <footer class="footer">
