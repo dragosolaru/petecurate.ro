@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://petecurate.ro/sitemap.xml
