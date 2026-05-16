@@ -13,13 +13,14 @@ jobs:
       - name: Deploy via FTP
         uses: SamKirkland/FTP-Deploy-Action@4.3.0
         with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
+          server: ${{ secrets.FTP_SERVER_PETECURATE }}
+          username: ${{ secrets.FTP_USERNAME_PETECURATE }}
+          password: ${{ secrets.FTP_PASSWORD_PETECURATE }}
           local-dir: ./
-          server-dir: /public_html/
+          server-dir: /public_html/petecurate.ro/
           exclude: |
             **/.git*
             **/.github
             **/README.md
             **/.gitignore
+            **/.DS_Store
