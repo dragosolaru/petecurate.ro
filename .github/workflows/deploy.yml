@@ -17,7 +17,7 @@ jobs:
           username: ${{ secrets.FTP_USERNAME_PETECURATE }}
           password: ${{ secrets.FTP_PASSWORD_PETECURATE }}
           local-dir: ./
-          server-dir: /petecurate.ro/
+          server-dir: /public_html/petecurate.ro/
           exclude: |
             **/.git*
             **/.github
