@@ -1,7 +1,9 @@
 # CLAUDE.md — petecurate.ro
 
 Site de o pagină pentru PeteCurate: curățare canapele, saltele și tapițerii la domiciliu
-în Cluj-Napoca și Florești.
+în Cluj-Napoca și Florești. **Lucrare mică, făcută pentru Vlad**, proprietarul
+serviciului — nu e un produs propriu. E în producție și nu se dezvoltă; se schimbă
+doar la cererea lui.
 
 - Tot site-ul e în `index.html` (HTML + CSS + JS inline), plus logo, 17 poze de
   portofoliu, `robots.txt` și `sitemap.xml`. Fără server, fără bază de date, fără login.
